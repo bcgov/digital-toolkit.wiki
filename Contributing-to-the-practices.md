@@ -2,7 +2,7 @@ Though the "practices" are not numbered on the site, they are organized sequenti
 
 ## To edit an existing practice: 
 
-1. [Visit the `_steps` folder](https://github.com/bcgov/innovation-toolkit/tree/master/_steps).
+1. [Visit the `_practices` folder](https://github.com/bcgov/innovation-toolkit/tree/master/_practices).
 1. Click the step that you would like to edit, then select the pencil icon (top-right)
 1. The repository will be automatically forked to your repository and you will be able to edit the file.
 1. When you are finished making all of your edits to the file, click the green "commit" button at the bottom of the page. There will be a place to provide a description of your change; this is to describe to the site steward, the nature of the change, and helps expedite the process.
