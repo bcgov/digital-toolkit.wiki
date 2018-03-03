@@ -4,7 +4,7 @@ There are a couple of ways to contribute: Either a) fork a repository, modify or
 
 Making suggestions and edits is as easy as forking this repository and submitting a pull request - just edit the relevant [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) files.
 
-### Editing Markdown
+### Some Assembly Required
 
 In order to contribute to this project, basic knowledge of the [Markdown syntax](https://daringfireball.net/projects/markdown/syntax) is required. Markdown is really easy to learn - basically you just edit the text inside the Mardown (`.md`, `.markdown`) files in order to change the content inside [the guides](https://github.com/bcgov/innovation-toolkit/tree/master/_guides).
 
