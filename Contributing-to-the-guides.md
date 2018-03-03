@@ -4,7 +4,7 @@ The guides can be edited on GitHub by [visiting the `_guides` folder](https://gi
 
 ### Editing guide front-matter and metadata
 
-Once you are editing a guide file, be sure to pay close attention the the "[front matter](https://jekyllrb.com/docs/frontmatter/)" at the top of the file. The front-matter is surrounded by two rows or "fences" of three hyphens, like this: 
+Once you are editing a guide file, be sure to pay close attention the the "[front matter](https://jekyllrb.com/docs/frontmatter/)" at the top of the file. The front-matter is surrounded by two rows or "fences" of three hyphens, like this:
 
 ```
 ---
@@ -42,6 +42,36 @@ Notice that the `title` and `guide` values are both exactly the same (in this ca
 
 ## Adding an entirely new guide
 
-1. [Visit the `_guides` folder](https://github.com/bcgov/innovation-toolkit/tree/master/_guides)
-1. Click the "Create new file" button
-1. 
+1.  [Visit the `_guides` folder](https://github.com/bcgov/innovation-toolkit/tree/master/_guides)
+1.  Click the "Create new file" button
+1.  At the top of your new file, you will see the path to the new file, like this: `innovation-toolkit/_guides/<blank>`
+1.  Enter your new guide name, followed by a forward slash and then "introduction.md" Example: `innovation-toolkit/_guides/my-new-guid-name/introduction.md` (Replace "my-new-guide-name" with the actual name of your new guide).
+1.  This will create a new folder called "my-new-guide-name" and an `introduction.md` file inside that folder.
+1.  Add the front matter:
+
+```jekyll
+---
+title: My New Guide Name
+guide: My New Guide Name
+---
+```
+
+Note that the `title` and `guide` values are exactly the same.
+
+Add content (in the form of markdown) to the `introduction.md` file. This content will show on the main page of the guide.
+
+You are now ready to add more pages to your guide.
+
+1.  Create another file using the same method outlined above for the `introduction.md` file. You may call the new file whatever you like but do not use capitals and replace spaces with a hyphen ("-").
+1.  Add front matter to the new guide file like before, but this time replace the `title` value with the title of that section of the new guide. Leave the `guide` value the same as the `introduction.md` file:
+
+````markdown
+```jekyll
+---
+title: My Awesome Title
+guide: My New Guide Name
+---
+```
+````
+
+Congrats! You have just created your first guide! Add more pages/sections to your guide by adding more files, following the process above.
