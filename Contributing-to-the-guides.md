@@ -49,7 +49,7 @@ Notice that the `title` and `guide` values are both exactly the same (in this ca
 1.  This will create a new folder called "my-new-guide-name" and an `introduction.md` file inside that folder.
 1.  Add the front matter:
 
-```jekyll
+```
 ---
 title: My New Guide Name
 guide: My New Guide Name
