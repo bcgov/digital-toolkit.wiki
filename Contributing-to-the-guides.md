@@ -65,13 +65,11 @@ You are now ready to add more pages to your guide.
 1.  Create another file using the same method outlined above for the `introduction.md` file. You may call the new file whatever you like but do not use capitals and replace spaces with a hyphen ("-").
 1.  Add front matter to the new guide file like before, but this time replace the `title` value with the title of that section of the new guide. Leave the `guide` value the same as the `introduction.md` file:
 
-````markdown
-```jekyll
+```
 ---
 title: My Awesome Title
 guide: My New Guide Name
 ---
 ```
-````
 
 Congrats! You have just created your first guide! Add more pages/sections to your guide by adding more files, following the process above.
