@@ -40,6 +40,23 @@ guide: Agile Scrum
 
 Notice that the `title` and `guide` values are both exactly the same (in this case "Agile Scrum").
 
+## Creating guide pages
+
+Name your guide's page file with the following convention: `title-of-my-guide-page.md` where the title of your guide is: "Title of My Guide Page"
+
+Place the title of the page inside the front-matter of your markdown file, like this: 
+
+```
+---
+title: Title of My Guide Page
+guide: Example Guide Name
+---
+```
+
+If you want to alter the eventual URL of the page, change the file name like this: `my-new-and-improved-guide-page-title.md` In this case the URL of the new guide page would become: `https://digital-toolkit.pathfinder.gov.bc.ca/guides/example-guide-name/my-new-and-improved-guide-page-title/` 
+
+Also note that the **breadcrumb** of this page would become: "My New and Improved Guide Page Title" We use the filename to create breadcrumbs and URLs on the Digital Toolkit site. 
+
 ## Adding an entirely new guide
 
 1.  [Visit the `_guides` folder](https://github.com/bcgov/innovation-toolkit/tree/master/_guides)
