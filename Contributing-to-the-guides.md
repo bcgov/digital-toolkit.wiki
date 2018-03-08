@@ -27,19 +27,6 @@ After you have edited the guide's front-matter, you can proceed to edit the guid
 
 Finish making your edits to the guide(s) on your fork of the website and then submit your [pull request](https://help.github.com/articles/creating-a-pull-request/) on GitHub.
 
-## The `introduction.md` file
-
-Each guide must have an `introduction.md` file inside the guide's folder. This is the main file for a specific guide. We use its content on the landing page of a given guide. You are free to edit this file also, however, please note that **the front-matter "`guide`" and "`title`" must be exactly the same**. For example, when editing [the Agile guide](https://github.com/bcgov/innovation-toolkit/tree/master/_guides/agile) the front matter in the `introduction.md` file would look like this:
-
-```
----
-title: Agile Scrum
-guide: Agile Scrum
----
-```
-
-Notice that the `title` and `guide` values are both exactly the same (in this case "Agile Scrum").
-
 ## Creating guide pages
 
 Name your guide's page file with the following convention: `title-of-my-guide-page.md` where the title of your guide is: "Title of My Guide Page"
@@ -57,9 +44,22 @@ If you want to alter the eventual URL of the page, change the file name like thi
 
 Also note that the **breadcrumb** of this page would become: "My New and Improved Guide Page Title" We use the filename to create breadcrumbs and URLs on the Digital Toolkit site. 
 
+## The `introduction.md` file
+
+Each guide must have an `introduction.md` file inside the guide's folder. This is the main file for a specific guide. We use its content on the landing page of a given guide. You are free to edit this file also, however, please note that **the front-matter "`guide`" and "`title`" must be exactly the same**. For example, when editing [the Agile guide](https://github.com/bcgov/innovation-toolkit/tree/master/_guides/agile) the front matter in the `introduction.md` file would look like this:
+
+```
+---
+title: Agile Scrum
+guide: Agile Scrum
+---
+```
+
+Notice that the `title` and `guide` values are both exactly the same (in this case "Agile Scrum").
+
 ## Adding an entirely new guide
 
-1.  [Visit the `_guides` folder](https://github.com/bcgov/innovation-toolkit/tree/master/_guides)
+1.  [Visit the `_guides` folder](https://github.com/bcgov/digital-toolkit/tree/master/_guides)
 1.  Click the "Create new file" button
 1.  At the top of your new file, you will see the path to the new file, like this: `innovation-toolkit/_guides/<blank>`
 1.  Enter your new guide name, followed by a forward slash and then "introduction.md" Example: `innovation-toolkit/_guides/my-new-guid-name/introduction.md` (Replace "my-new-guide-name" with the actual name of your new guide).
