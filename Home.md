@@ -1,6 +1,6 @@
-# BCGov Innovators Toolkit Wiki
+# BCGov Digital Toolkit Wiki
 
-The BCGov Innovators Toolkit is the reference repository for digital best practices across our teams. Most of our guides are open source, and you are free to use them as you wish.
+The BCGov Digital Toolkit is the reference repository of digital best practices in use across our teams. Most of our guides are open source, and you are free to use them as you wish.
 
 Our hope is that other digital service teams, both inside and outside of the BC government, will adopt or modify the practices outlined here.
 
@@ -8,7 +8,7 @@ By developing this material in the open, we hope to encourage expert review and 
 
 ## Table of Contents
 
-- [Contributing to the toolkit](https://github.com/bcgov/innovation-toolkit/wiki/Contributing-to-the-Digital-Toolkit)
-  - [Contributing to the guides](https://github.com/bcgov/innovation-toolkit/wiki/Contributing-to-the-guides)
-  - [Contributing to the examples](https://github.com/bcgov/innovation-toolkit/wiki/Contributing-to-the-examples)
-  - [Contributing to the practices](https://github.com/bcgov/innovation-toolkit/wiki/Contributing-to-the-practices)
+- [Contributing to the toolkit](https://github.com/bcgov/digital-toolkit/wiki/Contributing-to-the-Digital-Toolkit)
+  - [Contributing to the guides](https://github.com/bcgov/digital-toolkit/wiki/Contributing-to-the-guides)
+  - [Contributing to the examples](https://github.com/bcgov/digital-toolkit/wiki/Contributing-to-the-examples)
+  - [Contributing to the practices](https://github.com/bcgov/digital-toolkit/wiki/Contributing-to-the-practices)
