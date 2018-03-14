@@ -17,7 +17,7 @@ The Practices accept two values for front matter: `title` and an optional `glyph
 
 All possible icons are listed here: <https://getbootstrap.com/docs/3.3/components/> Simply copy the name of the icon you would like to use. For example: `glyphicon-asterisk` 
 
-Note that `glyphicon glyphicon-asterisk` is incorrect while `glyphicon-asterisk` _is_ correct (in other words, we do not copy the word "glyphicon" but we do copy the term "glyphicon-<nameOfIcon>". This becomes the icon name inside our website. Paste the icon name into the `glyphicon` front matter value, like this:
+Note that `glyphicon glyphicon-asterisk` is incorrect while `glyphicon-asterisk` _is_ correct (in other words, we do not copy the word "glyphicon" but we do copy the term "glyphicon-`<nameOfIcon>`". This becomes the icon name inside our website. Paste the icon name into the `glyphicon` front matter value, like this:
 
 ```
 ---
