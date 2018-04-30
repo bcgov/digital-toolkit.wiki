@@ -80,7 +80,7 @@ Add content (in the form of markdown) to the `introduction.md` file. This conten
 You are now ready to add more pages to your guide.
 
 1.  Create another file using the same method outlined above for the `introduction.md` file. You may call the new file whatever you like but do not use capitals and replace spaces with a hyphen ("-").
-1.  Add front matter to the new guide file like before, but this time replace the `title` value with the title of that section of the new guide. Leave the `guide` value the same as the `introduction.md` file:
+2.  Add front matter to the new guide file like before, but this time replace the `title` value with the title of that section of the new guide. Leave the `guide` value the same as the `introduction.md` file:
 
 ```
 ---
@@ -89,4 +89,7 @@ guide: My New Guide Name
 ---
 ```
 
-Congrats! You have just created your first guide! Add more pages/sections to your guide by adding more files, following the process above.
+Congrats! You have just created your first guide! Add more pages/sections to your guide by adding more files, following the process above. 
+
+Note: Guide pages will be shown in the navigation area in alphabetical order.  Often this is not of concern, but if a guide's pages are desired in a particular order, prefix the name of the page with a number followed immediately by a dash.  Smaller numbers will show up before larger numbers.  Example  '10-ponderous-tools.md'  which will be shown before non-numeric titles.  '20-agile-practices.md' will come after that one, and before a page named 'programming-with-passion.md'
+
