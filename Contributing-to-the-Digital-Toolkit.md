@@ -1,3 +1,5 @@
+If you made it here from the Digital Toolkit site, you now find yourself in Github - thus the change in look and feel.  This is where both the design and the content for the Digital Toolkit lives.  Procedures for changing the design of the Digital Toolkit are elsewhere - here is where to learn about adding or changing content.  Prerequisites include a basic understanding of Github, its concepts and its terms (eg, if you're unfamiliar "repo," "forking" a repository, "pull requests", get a handle on those first.)   
+
 There are a couple of ways to contribute: Either a) fork a repository, modify or create new content, and submit a pull request, or b) reach out to one of the contacts mentioned within the toolkit (`/contact-us`) to begin a discussion of alternate ways. One way may be as simple as submitting a Word document to the project owners.
 
 ## Making a contribution using GitHub
