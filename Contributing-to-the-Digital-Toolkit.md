@@ -12,4 +12,4 @@ In order to contribute to this project, basic knowledge of the [Markdown syntax]
 
 ## Making a contribution via email
 
-Copy and paste the content of the page you'd like to edit, make your edits and send them to the OCIO. Be sure to include the URL of the page that you are contributing to in your email.
+Copy and paste the content of the page you'd like to edit, make your edits and send them to the OCIO via the "Provide feedback on this..." button on toolkit pages. Be sure to include the URL of the page that you are contributing to in your email.
